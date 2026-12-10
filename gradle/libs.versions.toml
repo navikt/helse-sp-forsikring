@@ -2,15 +2,15 @@
 flyway = "13.13.0"
 coroutines = "1.11.0"
 ktor = "3.6.2"
-tbd-libs = "20261202.0840"
-sykepengerGradlePlugins = "20261202.0800"
+tbd-libs = "20261210.0930"
+sykepengerGradlePlugins = "20261209.1504"
 testcontainers = "2.0.5"
 
 [libraries]
 flyway-database-oracle = { module = "org.flywaydb:flyway-database-oracle", version.ref = "flyway" }
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
-cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.1"
+cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.2"
 httpclient5-fluent = "org.apache.httpcomponents.client5:httpclient5-fluent:5.6.5"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 ktor-serialization-jackson3 = { module = "io.ktor:ktor-serialization-jackson3", version.ref = "ktor" }
